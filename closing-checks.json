@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T08:43:23+00:00",
+  "updatedAt": "2026-11-30T21:44:52+00:00",
   "checks": [
     {
       "id": "apple",
       "currency": "USD",
-      "marketAsOf": "2026-11-27",
-      "close": "358.54",
+      "marketAsOf": "2026-11-30",
+      "close": "354.00",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://stockanalysis.com/stocks/aapl/history/",
-        "https://finviz.com/stock?t=AAPL"
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=105.AAPL&klt=101&fqt=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&beg=20261130&end=20261130",
+        "https://www.google.com/finance/quote/AAPL:NASDAQ"
       ],
       "reviewSources": []
     },
@@ -82,40 +82,29 @@
     {
       "id": "micron",
       "currency": "USD",
-      "marketAsOf": "2026-11-27",
-      "close": "646.95",
-      "planRevision": 1,
-      "matches": [
-        {
-          "variant": 0,
-          "order": 0,
-          "position": "within"
-        }
-      ],
-      "status": "insufficient",
-      "note": "提前收盘价646.95美元，仍在650美元首档上限内。公司披露多数2027年HBM供给已有协议，TrendForce称NAND价格承压，面向HBM及美国云厂商的价格相对有支撑。行业数据仍不足以确认美光的实际售价、订单和交付变化。首笔待核实，关注12月1日投资者活动及12月17日财报。",
-      "quoteSources": [
-        "https://raymondjames.websol.barchart.com/?0=NEWS&1_selected=stockQuote&module=stockDetail&region=US&symbol=MU",
-        "https://www.google.com/finance/quote/MU:NASDAQ"
-      ],
-      "reviewSources": [
-        "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm",
-        "https://www.trendforce.com/research/download/RP261126FW",
-        "https://micron.gcs-web.com/node/51206",
-        "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
-      ]
-    },
-    {
-      "id": "microsoft",
-      "currency": "USD",
-      "marketAsOf": "2026-11-27",
-      "close": "492.85",
+      "marketAsOf": "2026-11-30",
+      "close": "690.46",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://research.quotemedia.com/equity/home/overview?symbol=MSFT",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=105.MU&klt=101&fqt=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&beg=20261130&end=20261130",
+        "https://www.google.com/finance/quote/MU:NASDAQ"
+      ],
+      "reviewSources": []
+    },
+    {
+      "id": "microsoft",
+      "currency": "USD",
+      "marketAsOf": "2026-11-30",
+      "close": "487.20",
+      "planRevision": 1,
+      "matches": [],
+      "status": "not_reached",
+      "note": "收盘价尚未进入计划参考区间。",
+      "quoteSources": [
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=105.MSFT&klt=101&fqt=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&beg=20261130&end=20261130",
         "https://www.google.com/finance/quote/MSFT:NASDAQ"
       ],
       "reviewSources": []
@@ -153,8 +142,8 @@
     {
       "id": "nvidia",
       "currency": "USD",
-      "marketAsOf": "2026-11-27",
-      "close": "150.49",
+      "marketAsOf": "2026-11-30",
+      "close": "152.55",
       "planRevision": 1,
       "matches": [
         {
@@ -169,16 +158,16 @@
         }
       ],
       "status": "defer",
-      "note": "150.49美元触及155美元首档。黄仁勋复任后，董事会独立调查仍继续，国会问询安排在12月1日及2日。标普因治理风险将现有AA评级列入负面观察，评级尚未下调。三季报应收账款周转放缓，客户回款与交付仍待核验。原计划的治理和回款条件尚未通过，首笔暂缓。",
+      "note": "152.55美元仍在155美元首档上限内。公司11月30日宣布扩大出口合规措施，要求美国以外的新兴云服务商使用Fleet Intelligence核验芯片身份与位置。该措施有待验证执行效果，董事会独立调查仍在继续，国会问询安排为12月1日和2日。按原计划，治理、客户回款和交付待核实，首笔暂缓。",
       "quoteSources": [
-        "https://stockanalysis.com/stocks/nvda/history/",
-        "https://finviz.com/stock?t=NVDA"
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=105.NVDA&klt=101&fqt=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&beg=20261130&end=20261130",
+        "https://www.google.com/finance/quote/NVDA:NASDAQ"
       ],
       "reviewSources": [
+        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Expanded-National-Security-and-Export-Controls-Compliance-Programs/default.aspx",
         "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
         "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-moolenaar-and-crawford-release-statement-on-jensen-huang-s-reinstatement",
-        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
-        "https://www.streetinsider.com/Reuters/S%26P%2BGlobal%2Bplaces%2BNvidia%2Brating%2Bon%2BCreditWatch%2BNegative%2Bon%2Brising%2Bmanagement%2Band%2Bgovernance%2Brisks/27401473.html"
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm"
       ]
     },
     {
