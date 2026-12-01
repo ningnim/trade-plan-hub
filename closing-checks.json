@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T21:44:52+00:00",
+  "updatedAt": "2026-12-01T08:46:21+00:00",
   "checks": [
     {
       "id": "apple",
@@ -20,60 +20,60 @@
     {
       "id": "byd",
       "currency": "CNY",
-      "marketAsOf": "2026-11-30",
-      "close": "75.98",
+      "marketAsOf": "2026-12-01",
+      "close": "76.82",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.002594&klt=101&fqt=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&beg=20261130&end=20261130",
-        "https://qt.gtimg.cn/q=sz002594"
+        "https://qt.gtimg.cn/q=sz002594",
+        "https://hq.sinajs.cn/list=sz002594"
       ],
       "reviewSources": []
     },
     {
       "id": "cmb",
       "currency": "CNY",
-      "marketAsOf": "2026-11-30",
-      "close": "41.99",
+      "marketAsOf": "2026-12-01",
+      "close": "42.34",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600036&klt=101&fqt=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&beg=20261130&end=20261130",
-        "https://qt.gtimg.cn/q=sh600036"
+        "https://qt.gtimg.cn/q=sh600036",
+        "https://hq.sinajs.cn/list=sh600036"
       ],
       "reviewSources": []
     },
     {
       "id": "cypc",
       "currency": "CNY",
-      "marketAsOf": "2026-11-30",
-      "close": "31.03",
+      "marketAsOf": "2026-12-01",
+      "close": "31.26",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600900&klt=101&fqt=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&beg=20261130&end=20261130",
-        "https://qt.gtimg.cn/q=sh600900"
+        "https://qt.gtimg.cn/q=sh600900",
+        "https://hq.sinajs.cn/list=sh600900"
       ],
       "reviewSources": []
     },
     {
       "id": "laopu",
       "currency": "HKD",
-      "marketAsOf": "2026-11-30",
-      "close": "276.00",
+      "marketAsOf": "2026-12-01",
+      "close": "258.20",
       "planRevision": 3,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=116.06181&klt=101&fqt=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&beg=20261130&end=20261130",
-        "https://qt.gtimg.cn/q=hk06181"
+        "https://qt.gtimg.cn/q=hk06181",
+        "https://hq.sinajs.cn/list=rt_hk06181"
       ],
       "reviewSources": [
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112500533_c.pdf"
@@ -112,30 +112,30 @@
     {
       "id": "midea",
       "currency": "CNY",
-      "marketAsOf": "2026-11-30",
-      "close": "92.58",
+      "marketAsOf": "2026-12-01",
+      "close": "92.50",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.000333&klt=101&fqt=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&beg=20261130&end=20261130",
-        "https://qt.gtimg.cn/q=sz000333"
+        "https://qt.gtimg.cn/q=sz000333",
+        "https://hq.sinajs.cn/list=sz000333"
       ],
       "reviewSources": []
     },
     {
       "id": "moutai",
       "currency": "CNY",
-      "marketAsOf": "2026-11-30",
-      "close": "1465.50",
+      "marketAsOf": "2026-12-01",
+      "close": "1481.06",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600519&klt=101&fqt=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&beg=20261130&end=20261130",
-        "https://qt.gtimg.cn/q=sh600519"
+        "https://qt.gtimg.cn/q=sh600519",
+        "https://hq.sinajs.cn/list=sh600519"
       ],
       "reviewSources": []
     },
@@ -173,23 +173,23 @@
     {
       "id": "popmart",
       "currency": "HKD",
-      "marketAsOf": "2026-11-30",
-      "close": "139.90",
+      "marketAsOf": "2026-12-01",
+      "close": "138.40",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=116.09992&klt=101&fqt=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&beg=20261130&end=20261130",
-        "https://qt.gtimg.cn/q=hk09992"
+        "https://qt.gtimg.cn/q=hk09992",
+        "https://hq.sinajs.cn/list=rt_hk09992"
       ],
       "reviewSources": []
     },
     {
       "id": "zijin",
       "currency": "CNY",
-      "marketAsOf": "2026-11-30",
-      "close": "24.90",
+      "marketAsOf": "2026-12-01",
+      "close": "24.75",
       "planRevision": 5,
       "matches": [
         {
@@ -204,13 +204,13 @@
         }
       ],
       "status": "participate",
-      "note": "24.90元满足27元、25元两档，23元第三档未到。公司披露11月27日回购600万股A股用于员工持股或股权激励。结合三季报与卡莫阿经营披露，已核资料未见触发原暂停条件的新事项。若仍空仓，核对实际报价、仓位风险及新增公告后，可按原计划启动首笔。第二档要等首笔实际成交，再在25元上限内单独复核中周期盈利和加仓风险。",
+      "note": "24.75元满足27元、25元两档，23元第三档未到。公司披露11月30日回购400万股A股，金额约9920万元，用于员工持股或股权激励。复核三季报、卡莫阿经营披露及最新回购，未见触发原计划暂停的新事项。若仍空仓，核对实际报价、仓位风险及新增公告后可启动首笔。第二档须等首笔实际成交后，在25元上限内单独复核中周期盈利与下行风险。",
       "quoteSources": [
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.601899&klt=101&fqt=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&beg=20261130&end=20261130",
-        "https://qt.gtimg.cn/q=sh601899"
+        "https://qt.gtimg.cn/q=sh601899",
+        "https://hq.sinajs.cn/list=sh601899"
       ],
       "reviewSources": [
-        "https://www.zjky.cn/upload/file/2026/11/27/64c7aaaaa39a485885d10e52930af1ee.pdf",
+        "https://www.zjky.cn/upload/file/2026/11/30/3f8bb8e91a8945b3be11f0c9eb9bc3d0.pdf",
         "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620996.PDF",
         "https://www.ivanhoemines.com/wp-content/uploads/20260930-00000-MDA-vF.pdf"
       ]
@@ -218,8 +218,8 @@
     {
       "id": "zijin",
       "currency": "HKD",
-      "marketAsOf": "2026-11-30",
-      "close": "25.28",
+      "marketAsOf": "2026-12-01",
+      "close": "25.54",
       "planRevision": 5,
       "matches": [
         {
@@ -234,14 +234,14 @@
         }
       ],
       "status": "defer",
-      "note": "25.28港元满足28.8和27港元两档，24.5港元第三档未到。按当天1港元兑0.85656元人民币的中间价折算，较A股折价约13.0%。H股是替代方案，原计划要求按实际汇率、税费及流动性复核折价，并通过含汇率波动的下行压力测试。首笔暂缓。",
+      "note": "25.54港元满足28.8和27港元两档，24.5港元第三档未到。按当天1港元兑0.85603元人民币的中间价折算，较A股折价约11.7%，前一交易日约13.0%。H股作为替代方案，原计划要求核对实际换汇、税费与流动性，并通过含汇率波动的压力测试，首笔暂缓。",
       "quoteSources": [
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=116.02899&klt=101&fqt=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&beg=20261130&end=20261130",
-        "https://qt.gtimg.cn/q=hk02899"
+        "https://qt.gtimg.cn/q=hk02899",
+        "https://hq.sinajs.cn/list=rt_hk02899"
       ],
       "reviewSources": [
+        "https://app.xinhuanet.com/news/article.html?articleId=20261201c9907006711a479597417934ef836ce4",
         "https://www.chinamoney.com.cn/chinese/bkccpr/index.html",
-        "https://m.10jqka.com.cn/20261130/c682336901.shtml",
         "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/cc_HKSCC_NOM_389_2026.pdf"
       ]
     }
