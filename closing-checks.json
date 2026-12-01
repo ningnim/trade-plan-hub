@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T08:46:21+00:00",
+  "updatedAt": "2026-12-01T21:44:46+00:00",
   "checks": [
     {
       "id": "apple",
       "currency": "USD",
-      "marketAsOf": "2026-11-30",
-      "close": "354.00",
+      "marketAsOf": "2026-12-01",
+      "close": "351.19",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=105.AAPL&klt=101&fqt=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&beg=20261130&end=20261130",
-        "https://www.google.com/finance/quote/AAPL:NASDAQ"
+        "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1796101200&period2=1796187600&interval=1d",
+        "https://qt.gtimg.cn/q=usAAPL"
       ],
       "reviewSources": []
     },
@@ -82,32 +82,44 @@
     {
       "id": "micron",
       "currency": "USD",
-      "marketAsOf": "2026-11-30",
-      "close": "690.46",
+      "marketAsOf": "2026-12-01",
+      "close": "731.58",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=105.MU&klt=101&fqt=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&beg=20261130&end=20261130",
-        "https://www.google.com/finance/quote/MU:NASDAQ"
+        "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1796101200&period2=1796187600&interval=1d",
+        "https://qt.gtimg.cn/q=usMU"
       ],
       "reviewSources": []
     },
     {
       "id": "microsoft",
       "currency": "USD",
-      "marketAsOf": "2026-11-30",
-      "close": "487.20",
+      "marketAsOf": "2026-12-01",
+      "close": "475.46",
       "planRevision": 1,
-      "matches": [],
-      "status": "not_reached",
-      "note": "收盘价尚未进入计划参考区间。",
-      "quoteSources": [
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=105.MSFT&klt=101&fqt=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&beg=20261130&end=20261130",
-        "https://www.google.com/finance/quote/MSFT:NASDAQ"
+      "matches": [
+        {
+          "variant": 0,
+          "order": 0,
+          "position": "within"
+        }
       ],
-      "reviewSources": []
+      "status": "participate",
+      "note": "475.46美元进入480美元首档。最新季度Azure收入同比增长48%，下季按固定汇率指引增长49%–50%。云毛利率降至66%，高资本开支仍压低自由现金流，均已纳入原计划。OpenAI宣布扩大与AWS合作，符合原计划的非独占假设，本次公告未披露修改Azure合同或回款条款。欧盟对Azure的守门人认定仍待正式决定。若仍空仓，实际报价不高于480美元且未出现触发原暂停规则的新事实，可按原计划启用首笔。",
+      "quoteSources": [
+        "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1796101200&period2=1796187600&interval=1d",
+        "https://qt.gtimg.cn/q=usMSFT"
+      ],
+      "reviewSources": [
+        "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+        "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+        "https://openai.com/index/openai-aws-reinvent-2026/",
+        "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/",
+        "https://digital-markets-act.ec.europa.eu/commission-reaches-preliminary-position-amazons-and-microsofts-market-leading-cloud-services-should-2026-06-25_en"
+      ]
     },
     {
       "id": "midea",
@@ -142,33 +154,17 @@
     {
       "id": "nvidia",
       "currency": "USD",
-      "marketAsOf": "2026-11-30",
-      "close": "152.55",
+      "marketAsOf": "2026-12-01",
+      "close": "156.67",
       "planRevision": 1,
-      "matches": [
-        {
-          "variant": 0,
-          "order": 0,
-          "position": "within"
-        },
-        {
-          "variant": 1,
-          "order": 0,
-          "position": "within"
-        }
-      ],
-      "status": "defer",
-      "note": "152.55美元仍在155美元首档上限内。公司11月30日宣布扩大出口合规措施，要求美国以外的新兴云服务商使用Fleet Intelligence核验芯片身份与位置。该措施有待验证执行效果，董事会独立调查仍在继续，国会问询安排为12月1日和2日。按原计划，治理、客户回款和交付待核实，首笔暂缓。",
+      "matches": [],
+      "status": "not_reached",
+      "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=105.NVDA&klt=101&fqt=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&beg=20261130&end=20261130",
-        "https://www.google.com/finance/quote/NVDA:NASDAQ"
+        "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1796101200&period2=1796187600&interval=1d",
+        "https://qt.gtimg.cn/q=usNVDA"
       ],
-      "reviewSources": [
-        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Expanded-National-Security-and-Export-Controls-Compliance-Programs/default.aspx",
-        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
-        "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-moolenaar-and-crawford-release-statement-on-jensen-huang-s-reinstatement",
-        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm"
-      ]
+      "reviewSources": []
     },
     {
       "id": "popmart",
