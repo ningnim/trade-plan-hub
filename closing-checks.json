@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T21:44:46+00:00",
+  "updatedAt": "2026-12-02T08:44:12+00:00",
   "checks": [
     {
       "id": "apple",
@@ -20,23 +20,33 @@
     {
       "id": "byd",
       "currency": "CNY",
-      "marketAsOf": "2026-12-01",
-      "close": "76.82",
+      "marketAsOf": "2026-12-02",
+      "close": "73.85",
       "planRevision": 1,
-      "matches": [],
-      "status": "not_reached",
-      "note": "收盘价尚未进入计划参考区间。",
+      "matches": [
+        {
+          "variant": 0,
+          "order": 0,
+          "position": "within"
+        }
+      ],
+      "status": "insufficient",
+      "note": "73.85元重新进入70–74元首档。三季度扣非归母利润同比增长25.25%。公司11月产销快报披露新能源车销量50.02万辆、出口17.28万辆。公司销量统计包含出口，国内终端是否企稳仍待11月同口径品牌零售份额和主要车型实际成交折扣验证。按原条件，首笔待核实。",
       "quoteSources": [
         "https://qt.gtimg.cn/q=sz002594",
         "https://hq.sinajs.cn/list=sz002594"
       ],
-      "reviewSources": []
+      "reviewSources": [
+        "https://static.cninfo.com.cn/finalpage/2026-12-02/1225701659.PDF",
+        "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641442.PDF",
+        "https://cada.cn/Trends/info_91_10597.html"
+      ]
     },
     {
       "id": "cmb",
       "currency": "CNY",
-      "marketAsOf": "2026-12-01",
-      "close": "42.34",
+      "marketAsOf": "2026-12-02",
+      "close": "41.99",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
@@ -50,8 +60,8 @@
     {
       "id": "cypc",
       "currency": "CNY",
-      "marketAsOf": "2026-12-01",
-      "close": "31.26",
+      "marketAsOf": "2026-12-02",
+      "close": "30.94",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
@@ -65,8 +75,8 @@
     {
       "id": "laopu",
       "currency": "HKD",
-      "marketAsOf": "2026-12-01",
-      "close": "258.20",
+      "marketAsOf": "2026-12-02",
+      "close": "255.60",
       "planRevision": 3,
       "matches": [],
       "status": "not_reached",
@@ -124,8 +134,8 @@
     {
       "id": "midea",
       "currency": "CNY",
-      "marketAsOf": "2026-12-01",
-      "close": "92.50",
+      "marketAsOf": "2026-12-02",
+      "close": "91.78",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
@@ -139,8 +149,8 @@
     {
       "id": "moutai",
       "currency": "CNY",
-      "marketAsOf": "2026-12-01",
-      "close": "1481.06",
+      "marketAsOf": "2026-12-02",
+      "close": "1481.78",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
@@ -169,8 +179,8 @@
     {
       "id": "popmart",
       "currency": "HKD",
-      "marketAsOf": "2026-12-01",
-      "close": "138.40",
+      "marketAsOf": "2026-12-02",
+      "close": "135.20",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
@@ -184,8 +194,8 @@
     {
       "id": "zijin",
       "currency": "CNY",
-      "marketAsOf": "2026-12-01",
-      "close": "24.75",
+      "marketAsOf": "2026-12-02",
+      "close": "24.26",
       "planRevision": 5,
       "matches": [
         {
@@ -200,13 +210,13 @@
         }
       ],
       "status": "participate",
-      "note": "24.75元满足27元、25元两档，23元第三档未到。公司披露11月30日回购400万股A股，金额约9920万元，用于员工持股或股权激励。复核三季报、卡莫阿经营披露及最新回购，未见触发原计划暂停的新事项。若仍空仓，核对实际报价、仓位风险及新增公告后可启动首笔。第二档须等首笔实际成交后，在25元上限内单独复核中周期盈利与下行风险。",
+      "note": "24.26元满足27元、25元两档，23元第三档未到。最新公告披露11月累计回购3071.20万股A股，金额约7.26亿元，用于员工持股或股权激励。复核三季报、卡莫阿经营披露及回购进展，未见触发原暂停规则的新事项。若仍空仓，核对实际报价、仓位风险及新增公告后可按计划启用首笔。第二档须等首笔实际成交，在25元上限内复核中周期盈利与下行风险。",
       "quoteSources": [
         "https://qt.gtimg.cn/q=sh601899",
         "https://hq.sinajs.cn/list=sh601899"
       ],
       "reviewSources": [
-        "https://www.zjky.cn/upload/file/2026/11/30/3f8bb8e91a8945b3be11f0c9eb9bc3d0.pdf",
+        "https://static.cninfo.com.cn/finalpage/2026-12-02/1225701958.PDF",
         "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620996.PDF",
         "https://www.ivanhoemines.com/wp-content/uploads/20260930-00000-MDA-vF.pdf"
       ]
@@ -214,8 +224,8 @@
     {
       "id": "zijin",
       "currency": "HKD",
-      "marketAsOf": "2026-12-01",
-      "close": "25.54",
+      "marketAsOf": "2026-12-02",
+      "close": "25.02",
       "planRevision": 5,
       "matches": [
         {
@@ -230,14 +240,14 @@
         }
       ],
       "status": "defer",
-      "note": "25.54港元满足28.8和27港元两档，24.5港元第三档未到。按当天1港元兑0.85603元人民币的中间价折算，较A股折价约11.7%，前一交易日约13.0%。H股作为替代方案，原计划要求核对实际换汇、税费与流动性，并通过含汇率波动的压力测试，首笔暂缓。",
+      "note": "25.02港元满足28.8和27港元两档，24.5港元第三档未到。按当天1港元兑0.85575元人民币的中间价折算，较A股折价约11.7%。H股是替代方案，仍需按实际换汇、税费及流动性核实折价，并通过计入汇率波动的下行压力测试。首笔暂缓。",
       "quoteSources": [
         "https://qt.gtimg.cn/q=hk02899",
         "https://hq.sinajs.cn/list=rt_hk02899"
       ],
       "reviewSources": [
-        "https://app.xinhuanet.com/news/article.html?articleId=20261201c9907006711a479597417934ef836ce4",
-        "https://www.chinamoney.com.cn/chinese/bkccpr/index.html",
+        "https://www.chinamoney.com.cn/chinese/bkccpr/",
+        "https://news.smm.cn/news/WIAT5AZ4AKLCE5DKLYNZGYXYBSWOMPJXLROM5HA",
         "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/cc_HKSCC_NOM_389_2026.pdf"
       ]
     }
