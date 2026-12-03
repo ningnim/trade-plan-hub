@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T08:51:48+00:00",
+  "updatedAt": "2026-12-03T21:52:04+00:00",
   "checks": [
     {
       "id": "apple",
       "currency": "USD",
-      "marketAsOf": "2026-12-02",
-      "close": "350.95",
+      "marketAsOf": "2026-12-03",
+      "close": "346.85",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1796187600&period2=1796274000&interval=1d",
+        "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1796274000&period2=1796360400&interval=1d",
         "https://qt.gtimg.cn/q=usAAPL"
       ],
       "reviewSources": []
@@ -94,14 +94,14 @@
     {
       "id": "micron",
       "currency": "USD",
-      "marketAsOf": "2026-12-02",
-      "close": "719.51",
+      "marketAsOf": "2026-12-03",
+      "close": "761.10",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1796187600&period2=1796274000&interval=1d",
+        "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1796274000&period2=1796360400&interval=1d",
         "https://qt.gtimg.cn/q=usMU"
       ],
       "reviewSources": []
@@ -109,8 +109,8 @@
     {
       "id": "microsoft",
       "currency": "USD",
-      "marketAsOf": "2026-12-02",
-      "close": "476.54",
+      "marketAsOf": "2026-12-03",
+      "close": "467.11",
       "planRevision": 1,
       "matches": [
         {
@@ -120,9 +120,9 @@
         }
       ],
       "status": "participate",
-      "note": "476.54美元仍在480美元首档内。已核实的最新季报显示Azure收入同比增长48%，下季按固定汇率指引增长49%–50%。云毛利率和资本开支压力仍需跟踪，OpenAI扩大AWS合作符合原计划的非独占假设，欧盟对Azure的守门人认定仍待正式决定。本轮未见触发原暂停规则的新披露。若仍空仓，实际报价不高于480美元且无新暂停事项，可按原计划只启用首笔。",
+      "note": "467.11美元在480美元首档内，435美元第二档未到。已核实的最新财报显示Azure收入同比增长48%，下一季按固定汇率指引增长49%–50%。OpenAI的非独占合作、云毛利率与资本开支压力仍按原计划跟踪，欧盟对Azure的守门人认定仍待正式决定，本轮未见触发暂停规则的新公开事实。若仍空仓、实际报价不高于480美元且无新增暂停事项，可按原计划只启用首笔。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1796187600&period2=1796274000&interval=1d",
+        "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1796274000&period2=1796360400&interval=1d",
         "https://qt.gtimg.cn/q=usMSFT"
       ],
       "reviewSources": [
@@ -166,8 +166,8 @@
     {
       "id": "nvidia",
       "currency": "USD",
-      "marketAsOf": "2026-12-02",
-      "close": "151.72",
+      "marketAsOf": "2026-12-03",
+      "close": "150.57",
       "planRevision": 1,
       "matches": [
         {
@@ -182,17 +182,18 @@
         }
       ],
       "status": "defer",
-      "note": "151.72美元为12月2日除息后的不复权收盘价。本次每股派息0.25美元，按同口径加回股息为151.97美元，仍触及原155美元首档。众议院问询后，客户尽调与出口合规仍有未澄清问题，参议院12月3日将继续听证。首笔暂缓，待核验问询后的披露及客户回款、交付证据。",
+      "note": "150.57美元仍触及155美元首档，12月2日每股0.25美元除息对到档判断无影响。黄仁勋已在12月3日参议院听证会上就出口管制接受问询。已核资料未见董事会独立调查结论，客户尽调、回款与交付仍未得到进一步验证。按原计划暂缓首笔，继续核对调查结果和后续经营披露。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1796187600&period2=1796274000&interval=1d",
-        "https://qt.gtimg.cn/q=usNVDA"
+        "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1796274000&period2=1796360400&interval=1d",
+        "https://qt.gtimg.cn/q=usNVDA",
+        "https://stockanalysis.com/stocks/nvda/history/"
       ],
       "reviewSources": [
-        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
-        "https://stockanalysis.com/stocks/nvda/dividend/",
-        "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
         "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
-        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm"
+        "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+        "https://stockanalysis.com/stocks/nvda/dividend/"
       ]
     },
     {
