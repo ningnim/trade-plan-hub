@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T08:49:58+00:00",
+  "updatedAt": "2026-12-04T21:44:45+00:00",
   "checks": [
     {
       "id": "apple",
       "currency": "USD",
-      "marketAsOf": "2026-12-03",
-      "close": "346.85",
+      "marketAsOf": "2026-12-04",
+      "close": "345.87",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1796274000&period2=1796360400&interval=1d",
+        "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1796360400&period2=1796446800&interval=1d",
         "https://qt.gtimg.cn/q=usAAPL"
       ],
       "reviewSources": []
@@ -93,14 +93,14 @@
     {
       "id": "micron",
       "currency": "USD",
-      "marketAsOf": "2026-12-03",
-      "close": "761.10",
+      "marketAsOf": "2026-12-04",
+      "close": "727.08",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1796274000&period2=1796360400&interval=1d",
+        "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1796360400&period2=1796446800&interval=1d",
         "https://qt.gtimg.cn/q=usMU"
       ],
       "reviewSources": []
@@ -108,8 +108,8 @@
     {
       "id": "microsoft",
       "currency": "USD",
-      "marketAsOf": "2026-12-03",
-      "close": "467.11",
+      "marketAsOf": "2026-12-04",
+      "close": "450.00",
       "planRevision": 1,
       "matches": [
         {
@@ -119,16 +119,16 @@
         }
       ],
       "status": "participate",
-      "note": "467.11美元在480美元首档内，435美元第二档未到。已核实的最新财报显示Azure收入同比增长48%，下一季按固定汇率指引增长49%–50%。OpenAI的非独占合作、云毛利率与资本开支压力仍按原计划跟踪，欧盟对Azure的守门人认定仍待正式决定，本轮未见触发暂停规则的新公开事实。若仍空仓、实际报价不高于480美元且无新增暂停事项，可按原计划只启用首笔。",
+      "note": "450.00美元仍在480美元首档内，435美元第二档未到。最新财报显示Azure收入增长48%，下一季固定汇率增长指引为49%–50%。媒体报道OpenAI收入落后内部目标，微软季报已披露9月底对OpenAI应收款由60亿增至72亿美元，需继续核对回款。已查公开披露未见新增逾期、合同变更或指引下修。若仍空仓、实际报价不高于480美元且无新增暂停事项，可按原计划只启用首笔。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1796274000&period2=1796360400&interval=1d",
+        "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1796360400&period2=1796446800&interval=1d",
         "https://qt.gtimg.cn/q=usMSFT"
       ],
       "reviewSources": [
         "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
         "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
-        "https://openai.com/index/openai-aws-reinvent-2026/",
         "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/",
+        "https://www.streetinsider.com/General+News/OpenAI+trails+internal+fourth-quarter+revenue+targets,+WSJ+reports/27436410.html",
         "https://digital-markets-act.ec.europa.eu/commission-reaches-preliminary-position-amazons-and-microsofts-market-leading-cloud-services-should-2026-06-25_en"
       ]
     },
@@ -165,8 +165,8 @@
     {
       "id": "nvidia",
       "currency": "USD",
-      "marketAsOf": "2026-12-03",
-      "close": "150.57",
+      "marketAsOf": "2026-12-04",
+      "close": "138.81",
       "planRevision": 1,
       "matches": [
         {
@@ -175,24 +175,33 @@
           "position": "within"
         },
         {
+          "variant": 0,
+          "order": 1,
+          "position": "within"
+        },
+        {
           "variant": 1,
           "order": 0,
+          "position": "within"
+        },
+        {
+          "variant": 1,
+          "order": 1,
           "position": "within"
         }
       ],
       "status": "defer",
-      "note": "150.57美元仍触及155美元首档，12月2日每股0.25美元除息对到档判断无影响。黄仁勋已在12月3日参议院听证会上就出口管制接受问询。已核资料未见董事会独立调查结论，客户尽调、回款与交付仍未得到进一步验证。按原计划暂缓首笔，继续核对调查结果和后续经营披露。",
+      "note": "138.81美元跌穿155和145美元前两档，130美元第三档未到。截至复核，SEC尚未列出最新季度完整10-Q或延期通知，媒体报道的延迟仍待公司确认。黄仁勋在12月3日参议院听证会上证实公司仍在核查芯片转运，董事会独立调查结论尚未披露。依原计划暂缓首笔，待完整季报及后续披露验证客户尽调、交付和回款。两档到价不推进成交轮次。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1796274000&period2=1796360400&interval=1d",
-        "https://qt.gtimg.cn/q=usNVDA",
-        "https://stockanalysis.com/stocks/nvda/history/"
+        "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1796360400&period2=1796446800&interval=1d",
+        "https://qt.gtimg.cn/q=usNVDA"
       ],
       "reviewSources": [
-        "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
-        "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf",
-        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
+        "https://data.sec.gov/submissions/CIK0001045810.json",
         "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
-        "https://stockanalysis.com/stocks/nvda/dividend/"
+        "https://www.banking.senate.gov/newsroom/minority/warren-closing-questions-for-nvidia-ceo-jensen-huang",
+        "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors",
+        "https://investor.nvidia.com/financial-info/financial-reports/"
       ]
     },
     {
