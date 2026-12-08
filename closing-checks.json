@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T22:02:39+00:00",
+  "updatedAt": "2026-12-08T08:46:38+00:00",
   "checks": [
     {
       "id": "apple",
@@ -20,8 +20,8 @@
     {
       "id": "byd",
       "currency": "CNY",
-      "marketAsOf": "2026-12-07",
-      "close": "73.63",
+      "marketAsOf": "2026-12-08",
+      "close": "72.89",
       "planRevision": 1,
       "matches": [
         {
@@ -31,24 +31,25 @@
         }
       ],
       "status": "insufficient",
-      "note": "73.63元进入70–74元首档。三季度扣非归母利润同比改善。乘联分会初步统计11月全国新能源乘用车零售118.9万辆，同比下降10%、环比增长7%。公司快报含出口，12月3日投资者交流也未补足国内零售份额或成交折扣。待核实11月比亚迪国内新能源零售份额、近三个月同口径趋势及主要车型实际成交折扣，首笔暂不启动。",
+      "note": "72.89元仍在70–74元首档内。三季度扣非归母利润同比改善。乘联分会11月正式月报将全国新能源乘用车零售更新为124.6万辆，同比下降5.8%、环比增长11.8%。公司产销快报为含出口口径，仍需核实比亚迪近三个月的国内新能源零售份额能否维持约23%，以及主要车型的实际成交折扣，首笔暂不启动。",
       "quoteSources": [
         "https://qt.gtimg.cn/q=sz002594",
-        "https://hq.sinajs.cn/list=sz002594"
+        "https://hq.sinajs.cn/list=sz002594",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.002594&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57&klt=101&fqt=0&beg=20261208&end=20261208"
       ],
       "reviewSources": [
         "https://static.cninfo.com.cn/finalpage/2026-12-02/1225701659.PDF",
         "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641442.PDF",
-        "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-04/doc-inkaxhpu9760847.shtml",
-        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12740587&stockid=002594",
-        "https://cada.cn/Trends/info_91_10597.html"
+        "https://www.stcn.com/article/detail/4371473.html",
+        "https://www.ithome.com/1/038/541.htm",
+        "https://static.cninfo.com.cn/finalpage/2026-12-03/1225706850.PDF"
       ]
     },
     {
       "id": "cmb",
       "currency": "CNY",
-      "marketAsOf": "2026-12-07",
-      "close": "42.44",
+      "marketAsOf": "2026-12-08",
+      "close": "42.27",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
@@ -62,8 +63,8 @@
     {
       "id": "cypc",
       "currency": "CNY",
-      "marketAsOf": "2026-12-07",
-      "close": "31.15",
+      "marketAsOf": "2026-12-08",
+      "close": "30.50",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
@@ -77,8 +78,8 @@
     {
       "id": "laopu",
       "currency": "HKD",
-      "marketAsOf": "2026-12-07",
-      "close": "266.60",
+      "marketAsOf": "2026-12-08",
+      "close": "270.60",
       "planRevision": 3,
       "matches": [],
       "status": "not_reached",
@@ -136,8 +137,8 @@
     {
       "id": "midea",
       "currency": "CNY",
-      "marketAsOf": "2026-12-07",
-      "close": "94.21",
+      "marketAsOf": "2026-12-08",
+      "close": "92.72",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
@@ -151,8 +152,8 @@
     {
       "id": "moutai",
       "currency": "CNY",
-      "marketAsOf": "2026-12-07",
-      "close": "1532.88",
+      "marketAsOf": "2026-12-08",
+      "close": "1502.00",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
@@ -207,8 +208,8 @@
     {
       "id": "popmart",
       "currency": "HKD",
-      "marketAsOf": "2026-12-07",
-      "close": "134.00",
+      "marketAsOf": "2026-12-08",
+      "close": "134.30",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
@@ -222,8 +223,8 @@
     {
       "id": "zijin",
       "currency": "CNY",
-      "marketAsOf": "2026-12-07",
-      "close": "24.35",
+      "marketAsOf": "2026-12-08",
+      "close": "24.85",
       "planRevision": 5,
       "matches": [
         {
@@ -237,24 +238,25 @@
           "position": "within"
         }
       ],
-      "status": "participate",
-      "note": "24.35元满足27元及25元前两档，23元第三档未到。复核三季报、卡莫阿经营指引及最新回购披露，回购股份用于员工持股或股权激励，本轮未见触发暂停规则的新事项。若仍空仓，在原计划有效期内核对实际报价、仓位风险与新增公告后，只启用原首笔。第二笔等首笔实际成交，再在25元上限内复核中周期盈利和加仓风险。原20个交易日窗口临近届满。",
+      "status": "defer",
+      "note": "24.85元满足27元和25元前两档，23元第三档未到。自11月10日原计划的次一交易日起计，12月8日收盘届满20个交易日，未执行的首笔和加仓暂缓。最新回购用于员工持股或股权激励。重启前按最新金铜价格及可得的实现价、成本与卡莫阿、巨龙二期和朱诺进展复核盈利和现金流，再校验原估值及资金池下行情景。",
       "quoteSources": [
         "https://qt.gtimg.cn/q=sh601899",
-        "https://hq.sinajs.cn/list=sh601899"
+        "https://hq.sinajs.cn/list=sh601899",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.601899&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57&klt=101&fqt=0&beg=20261208&end=20261208"
       ],
       "reviewSources": [
         "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620996.PDF",
-        "https://www.ivanhoemines.com/wp-content/uploads/20260930-00000-MDA-vF.pdf",
-        "https://www.zjky.cn/upload/file/2026/12/04/ec45a182a3274b999d2f2921787f83c5.pdf",
-        "https://static.cninfo.com.cn/finalpage/2026-12-03/1225703905.PDF"
+        "https://www.ivanhoemines.com/news-stories/news-release/ivanhoe-mines-issues-2026-third-quarter-financial-results-overview-of-operations-and-exploration-activities/",
+        "https://www.zjky.cn/upload/file/2026/12/07/0e8c6355a9c5465c8df34008407af114.pdf",
+        "https://www.sse.com.cn/disclosure/dealinstruc/closed/"
       ]
     },
     {
       "id": "zijin",
       "currency": "HKD",
-      "marketAsOf": "2026-12-07",
-      "close": "25.08",
+      "marketAsOf": "2026-12-08",
+      "close": "25.64",
       "planRevision": 5,
       "matches": [
         {
@@ -269,16 +271,18 @@
         }
       ],
       "status": "defer",
-      "note": "25.08港元满足28.80及27港元前两档，24.50港元第三档未到。按当日每港元兑0.85616元人民币中间价，较A股折价约11.8%。H股为替代方案。按原计划暂缓首笔，待核实际换汇、税费与流动性后的折价，并确认计入汇率波动的资金池下行风险可承受。",
+      "note": "25.64港元满足28.80和27港元前两档，24.50港元第三档未到。原20个交易日窗口已在12月8日收盘届满。按每港元兑0.85597元人民币中间价，较A股折价约11.7%。H股仍作替代方案，暂缓首笔，待复核矿山及盈利假设、实际汇率税费和流动性，并重做含汇率波动的下行压力测试。",
       "quoteSources": [
         "https://qt.gtimg.cn/q=hk02899",
-        "https://hq.sinajs.cn/list=rt_hk02899"
+        "https://hq.sinajs.cn/list=rt_hk02899",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=116.02899&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57&klt=101&fqt=0&beg=20261208&end=20261208"
       ],
       "reviewSources": [
-        "https://news.yunnan.cn/system/2026/12/07/034210894.shtml",
-        "https://www.huilvbiao.com/mid/2026-12-07",
-        "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/cc_HKSCC_NOM_389_2026.pdf",
-        "https://www.zjky.cn/upload/file/2026/12/04/ec45a182a3274b999d2f2921787f83c5.pdf"
+        "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620996.PDF",
+        "https://www.ivanhoemines.com/news-stories/news-release/ivanhoe-mines-issues-2026-third-quarter-financial-results-overview-of-operations-and-exploration-activities/",
+        "https://www.zjky.cn/upload/file/2026/12/07/0e8c6355a9c5465c8df34008407af114.pdf",
+        "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?COLLCC=1275801109",
+        "https://www.xinhuanet.com/20261208/4bb5bfd564074759bf4a6aacecd674ad/c.html"
       ]
     }
   ]
