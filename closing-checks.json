@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T08:46:38+00:00",
+  "updatedAt": "2026-12-08T21:49:42+00:00",
   "checks": [
     {
       "id": "apple",
       "currency": "USD",
-      "marketAsOf": "2026-12-07",
-      "close": "349.46",
+      "marketAsOf": "2026-12-08",
+      "close": "354.05",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1796619600&period2=1796706000&interval=1d",
+        "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1796706000&period2=1796792400&interval=1d",
         "https://qt.gtimg.cn/q=usAAPL"
       ],
       "reviewSources": []
@@ -95,14 +95,14 @@
     {
       "id": "micron",
       "currency": "USD",
-      "marketAsOf": "2026-12-07",
-      "close": "678.12",
+      "marketAsOf": "2026-12-08",
+      "close": "665.15",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1796619600&period2=1796706000&interval=1d",
+        "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1796706000&period2=1796792400&interval=1d",
         "https://qt.gtimg.cn/q=usMU"
       ],
       "reviewSources": []
@@ -110,8 +110,8 @@
     {
       "id": "microsoft",
       "currency": "USD",
-      "marketAsOf": "2026-12-07",
-      "close": "458.57",
+      "marketAsOf": "2026-12-08",
+      "close": "476.88",
       "planRevision": 1,
       "matches": [
         {
@@ -121,17 +121,17 @@
         }
       ],
       "status": "participate",
-      "note": "458.57美元仍在480美元首档内，435美元第二档未到。复核最新季报及经营指引，Azure上季增长48%，本季固定汇率增长指引49%–50%。OpenAI相关应收与回款继续跟踪，尚未见新增逾期或指引下修。欧盟对Azure的守门人认定仍待正式决定。若仍空仓、实际报价不高于480美元且没有触发原暂停规则的新披露，可按原计划仅启用首笔。",
+      "note": "476.88美元仍在480美元首档内，435美元第二档未到。最新季报与电话会仍支持Azure下一季按固定汇率增长49%–50%的指引。截至复核，微软股东会官网尚无会议逐字稿，未见SEC会后表决文件，已核公开披露未见指引下修或OpenAI应收新增逾期。若仍空仓、实际报价不高于480美元且未出现触发原暂停规则的新事实，可按原计划只启用首笔，继续核对会后公告及回款。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1796619600&period2=1796706000&interval=1d",
+        "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1796706000&period2=1796792400&interval=1d",
         "https://qt.gtimg.cn/q=usMSFT"
       ],
       "reviewSources": [
         "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
         "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+        "https://www.microsoft.com/en-us/investor/annual-meeting",
         "https://data.sec.gov/submissions/CIK0000789019.json",
-        "https://digital-markets-act.ec.europa.eu/commission-reaches-preliminary-position-amazons-and-microsofts-market-leading-cloud-services-should-2026-06-25_en",
-        "https://openai.com/index/openai-aws-reinvent-2026/"
+        "https://digital-markets-act.ec.europa.eu/commission-reaches-preliminary-position-amazons-and-microsofts-market-leading-cloud-services-should-2026-06-25_en"
       ]
     },
     {
@@ -167,8 +167,8 @@
     {
       "id": "nvidia",
       "currency": "USD",
-      "marketAsOf": "2026-12-07",
-      "close": "130.87",
+      "marketAsOf": "2026-12-08",
+      "close": "129.86",
       "planRevision": 1,
       "matches": [
         {
@@ -182,6 +182,11 @@
           "position": "within"
         },
         {
+          "variant": 0,
+          "order": 2,
+          "position": "within"
+        },
+        {
           "variant": 1,
           "order": 0,
           "position": "within"
@@ -190,18 +195,24 @@
           "variant": 1,
           "order": 1,
           "position": "within"
+        },
+        {
+          "variant": 1,
+          "order": 2,
+          "position": "within"
         }
       ],
       "status": "defer",
-      "note": "130.87美元跌穿155和145美元前两档，正式收盘仍高于130美元第三档。公司12月4日盘后向SEC提交延期通知，确认财务报告内控存在重大缺陷，并在复查部分受管制产品的台湾出货。公司表示已发布的历史合并财务报表未因上述缺陷出现错报。最新完整10-Q和独立调查结论仍未披露，按原计划暂缓首笔。待核对季报、内控整改、出口合规及其对客户信用、交付和回款的影响。",
+      "note": "129.86美元达到155、145和130美元前三档。SEC仍未列出最新完整10-Q，延期通知已披露财务报告内控重大缺陷。美国司法部12月8日公开涉及Megaspeed及其客户的修订起诉书，被起诉者为相关个人。依原计划继续暂缓首笔，待完整季报、内控整改及独立调查披露，以核实客户尽调、交付和回款。130美元第三笔原本还需再有一个季度经营验证。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1796619600&period2=1796706000&interval=1d",
+        "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1796706000&period2=1796792400&interval=1d",
         "https://qt.gtimg.cn/q=usNVDA"
       ],
       "reviewSources": [
         "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
         "https://data.sec.gov/submissions/CIK0001045810.json",
-        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+        "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+        "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
         "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/"
       ]
     },
