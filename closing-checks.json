@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T08:42:40+00:00",
+  "updatedAt": "2026-12-09T21:53:49+00:00",
   "checks": [
     {
       "id": "apple",
       "currency": "USD",
-      "marketAsOf": "2026-12-08",
-      "close": "354.05",
+      "marketAsOf": "2026-12-09",
+      "close": "352.27",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1796706000&period2=1796792400&interval=1d",
+        "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1796792400&period2=1796878800&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usAAPL"
       ],
       "reviewSources": []
@@ -94,14 +94,14 @@
     {
       "id": "micron",
       "currency": "USD",
-      "marketAsOf": "2026-12-08",
-      "close": "665.15",
+      "marketAsOf": "2026-12-09",
+      "close": "739.08",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1796706000&period2=1796792400&interval=1d",
+        "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1796792400&period2=1796878800&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usMU"
       ],
       "reviewSources": []
@@ -109,8 +109,8 @@
     {
       "id": "microsoft",
       "currency": "USD",
-      "marketAsOf": "2026-12-08",
-      "close": "476.88",
+      "marketAsOf": "2026-12-09",
+      "close": "457.89",
       "planRevision": 1,
       "matches": [
         {
@@ -119,18 +119,18 @@
           "position": "within"
         }
       ],
-      "status": "participate",
-      "note": "476.88美元仍在480美元首档内，435美元第二档未到。最新季报与电话会仍支持Azure下一季按固定汇率增长49%–50%的指引。截至复核，微软股东会官网尚无会议逐字稿，未见SEC会后表决文件，已核公开披露未见指引下修或OpenAI应收新增逾期。若仍空仓、实际报价不高于480美元且未出现触发原暂停规则的新事实，可按原计划只启用首笔，继续核对会后公告及回款。",
+      "status": "defer",
+      "note": "457.89美元达到480美元首档，435美元第二档未到。欧委会12月8日已正式将Azure指定为《数字市场法》守门人，给予六个月合规期。新义务涉及客户切换与数据可携带性，直接关系原计划的客户留存假设。微软最新8-K公布股东会表决，未量化Azure监管影响。按原计划的重大监管事件规则暂缓首笔，待核微软合规措施、续约和定价影响、云毛利与现金回报，再评估已有档位。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1796706000&period2=1796792400&interval=1d",
+        "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1796792400&period2=1796878800&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usMSFT"
       ],
       "reviewSources": [
+        "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+        "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2704/IP_26_2704_EN.pdf",
+        "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
         "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
-        "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
-        "https://www.microsoft.com/en-us/investor/annual-meeting",
-        "https://data.sec.gov/submissions/CIK0000789019.json",
-        "https://digital-markets-act.ec.europa.eu/commission-reaches-preliminary-position-amazons-and-microsofts-market-leading-cloud-services-should-2026-06-25_en"
+        "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1"
       ]
     },
     {
@@ -166,8 +166,8 @@
     {
       "id": "nvidia",
       "currency": "USD",
-      "marketAsOf": "2026-12-08",
-      "close": "129.86",
+      "marketAsOf": "2026-12-09",
+      "close": "132.82",
       "planRevision": 1,
       "matches": [
         {
@@ -181,11 +181,6 @@
           "position": "within"
         },
         {
-          "variant": 0,
-          "order": 2,
-          "position": "within"
-        },
-        {
           "variant": 1,
           "order": 0,
           "position": "within"
@@ -194,25 +189,19 @@
           "variant": 1,
           "order": 1,
           "position": "within"
-        },
-        {
-          "variant": 1,
-          "order": 2,
-          "position": "within"
         }
       ],
       "status": "defer",
-      "note": "129.86美元达到155、145和130美元前三档。SEC仍未列出最新完整10-Q，延期通知已披露财务报告内控重大缺陷。美国司法部12月8日公开涉及Megaspeed及其客户的修订起诉书，被起诉者为相关个人。依原计划继续暂缓首笔，待完整季报、内控整改及独立调查披露，以核实客户尽调、交付和回款。130美元第三笔原本还需再有一个季度经营验证。",
+      "note": "132.82美元仍触及155、145美元前两档，130美元第三档本日收盘未到。公司12月9日盘后提交完整10-Q与管理层薪酬8-K。季报确认财务报告内控重大缺陷，整改有效性尚待测试，独立调查仍在进行。部分台湾出货合规复查的潜在罚款可能重大，暂无法估算。依原计划暂缓首笔，待核内控整改、调查结论及客户信用、交付与回款证据。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1796706000&period2=1796792400&interval=1d",
+        "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1796792400&period2=1796878800&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usNVDA"
       ],
       "reviewSources": [
-        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-        "https://data.sec.gov/submissions/CIK0001045810.json",
-        "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
-        "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
-        "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/"
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+        "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
       ]
     },
     {
