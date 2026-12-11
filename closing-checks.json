@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T21:50:22+00:00",
+  "updatedAt": "2026-12-11T08:46:08+00:00",
   "checks": [
     {
       "id": "apple",
@@ -20,8 +20,8 @@
     {
       "id": "byd",
       "currency": "CNY",
-      "marketAsOf": "2026-12-10",
-      "close": "72.69",
+      "marketAsOf": "2026-12-11",
+      "close": "73.36",
       "planRevision": 1,
       "matches": [
         {
@@ -31,7 +31,7 @@
         }
       ],
       "status": "defer",
-      "note": "72.69元仍在70–74元首档。三季度扣非利润同比改善。乘联分会口径下，国内新能源乘用车零售份额从10月约22.6%降至11月约22.0%。摩根士丹利渠道跟踪估算，11月较指导价的平均零售折扣从8.9%扩大至9.7%。份额和价格均未显示终端企稳，原首笔暂缓。待后续同口径份额及主要车型成交价证明企稳，再结合扣非利润和现金转化复核。",
+      "note": "73.36元进入70–74元首档。三季度扣非利润同比改善。乘联分会口径的国内新能源乘用车零售份额由10月约22.6%降至11月约22.0%，摩根士丹利渠道跟踪估算的11月平均零售折扣由8.9%扩大至9.7%。终端企稳条件尚未满足，首笔暂缓。待后续同口径零售份额与主要车型成交价确认企稳，再结合扣非利润及现金转化复核。",
       "quoteSources": [
         "https://qt.gtimg.cn/q=sz002594",
         "https://hq.sinajs.cn/list=sz002594"
@@ -47,8 +47,8 @@
     {
       "id": "cmb",
       "currency": "CNY",
-      "marketAsOf": "2026-12-10",
-      "close": "42.47",
+      "marketAsOf": "2026-12-11",
+      "close": "42.51",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
@@ -62,8 +62,8 @@
     {
       "id": "cypc",
       "currency": "CNY",
-      "marketAsOf": "2026-12-10",
-      "close": "30.30",
+      "marketAsOf": "2026-12-11",
+      "close": "30.64",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
@@ -77,8 +77,8 @@
     {
       "id": "laopu",
       "currency": "HKD",
-      "marketAsOf": "2026-12-10",
-      "close": "268.80",
+      "marketAsOf": "2026-12-11",
+      "close": "268.60",
       "planRevision": 3,
       "matches": [],
       "status": "not_reached",
@@ -136,8 +136,8 @@
     {
       "id": "midea",
       "currency": "CNY",
-      "marketAsOf": "2026-12-10",
-      "close": "92.78",
+      "marketAsOf": "2026-12-11",
+      "close": "93.31",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
@@ -151,8 +151,8 @@
     {
       "id": "moutai",
       "currency": "CNY",
-      "marketAsOf": "2026-12-10",
-      "close": "1525.52",
+      "marketAsOf": "2026-12-11",
+      "close": "1542.00",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
@@ -217,8 +217,8 @@
     {
       "id": "popmart",
       "currency": "HKD",
-      "marketAsOf": "2026-12-10",
-      "close": "133.50",
+      "marketAsOf": "2026-12-11",
+      "close": "134.50",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
@@ -232,18 +232,23 @@
     {
       "id": "zijin",
       "currency": "CNY",
-      "marketAsOf": "2026-12-10",
-      "close": "25.16",
+      "marketAsOf": "2026-12-11",
+      "close": "24.76",
       "planRevision": 5,
       "matches": [
         {
           "variant": 0,
           "order": 0,
           "position": "within"
+        },
+        {
+          "variant": 0,
+          "order": 1,
+          "position": "within"
         }
       ],
       "status": "defer",
-      "note": "25.16元仅满足27元首档，25元和23元未到。原20个交易日有效期于12月8日收盘届满，首笔及加仓继续暂缓。公司新披露12月9日回购140万股A股用于员工持股或股权激励。重启前用最新金铜价格、矿山指引、实现价与成本复核中周期盈利、权益现金流和资金池下行情景。",
+      "note": "24.76元满足27元、25元前两档，23元第三档未到。原研究有效期于12月8日收盘届满，首笔及后续未执行批次暂缓。12月10日披露确认公司前一日回购140万股A股用于员工持股或股权激励。重启前复核卡莫阿和巨龙等矿山进展、金铜实现价与成本，以及中周期现金流和下行情景。",
       "quoteSources": [
         "https://qt.gtimg.cn/q=sh601899",
         "https://hq.sinajs.cn/list=sh601899"
@@ -251,15 +256,15 @@
       "reviewSources": [
         "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620996.PDF",
         "https://www.ivanhoemines.com/news-stories/news-release/ivanhoe-mines-issues-2026-third-quarter-financial-results-overview-of-operations-and-exploration-activities/",
-        "https://www.zjky.cn/upload/file/2026/12/09/bd5302d96a274dce9aa5acaa2bee221a.pdf",
+        "https://www.zjky.cn/upload/file/2026/12/10/929e139b60be473faa8323292b69a02b.pdf",
         "https://www.sse.com.cn/disclosure/dealinstruc/closed/"
       ]
     },
     {
       "id": "zijin",
       "currency": "HKD",
-      "marketAsOf": "2026-12-10",
-      "close": "25.56",
+      "marketAsOf": "2026-12-11",
+      "close": "24.90",
       "planRevision": 5,
       "matches": [
         {
@@ -274,17 +279,17 @@
         }
       ],
       "status": "defer",
-      "note": "25.56港元满足28.80和27港元前两档，24.50港元第三档未到。按当日每港元兑0.85652元人民币中间价，较A股折价约13.0%。原计划已届满，首笔继续暂缓。公司公布拟召开的临时股东会及股份过户登记时间，议案待正式披露。重新核验矿山与盈利假设时，同时检查实际换汇、税费、流动性和汇率压力情景。",
+      "note": "24.90港元满足28.80及27港元前两档，24.50港元第三档未到。按当日每港元兑0.85653元人民币的中间价，较A股折价约13.9%。原研究有效期于12月8日收盘届满，首笔及后续未执行批次暂缓。重启前复核矿山进展、盈利及现金流假设，并核对实际换汇、税费、流动性及汇率下行情景。",
       "quoteSources": [
         "https://qt.gtimg.cn/q=hk02899",
         "https://hq.sinajs.cn/list=rt_hk02899"
       ],
       "reviewSources": [
-        "https://www.ivanhoemines.com/news-stories/news-release/ivanhoe-mines-issues-2026-third-quarter-financial-results-overview-of-operations-and-exploration-activities/",
         "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620996.PDF",
+        "https://www.ivanhoemines.com/news-stories/news-release/ivanhoe-mines-issues-2026-third-quarter-financial-results-overview-of-operations-and-exploration-activities/",
+        "https://www.zjky.cn/upload/file/2026/12/10/929e139b60be473faa8323292b69a02b.pdf",
         "https://www.zjky.cn/upload/file/2026/12/09/5612335f8537430faef33d28ec0259c9.pdf",
-        "https://www1.xinhuanet.com/fortune/20261210/bc8d0d976cdf46b6ac91b904ec42dc49/c.html",
-        "https://www.zhunshangshi.com/huilv/?cur=CNYHKD&r=1"
+        "https://m.sohu.com/a/1113280651_267106"
       ]
     }
   ]
