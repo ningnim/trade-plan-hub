@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T08:46:08+00:00",
+  "updatedAt": "2026-12-11T21:49:19+00:00",
   "checks": [
     {
       "id": "apple",
       "currency": "USD",
-      "marketAsOf": "2026-12-10",
-      "close": "341.43",
+      "marketAsOf": "2026-12-11",
+      "close": "338.65",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1796878800&period2=1796965200&interval=1d&events=div%2Csplits",
+        "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1796965200&period2=1797051600&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usAAPL"
       ],
       "reviewSources": []
@@ -94,14 +94,14 @@
     {
       "id": "micron",
       "currency": "USD",
-      "marketAsOf": "2026-12-10",
-      "close": "709.77",
+      "marketAsOf": "2026-12-11",
+      "close": "756.75",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1796878800&period2=1796965200&interval=1d&events=div%2Csplits",
+        "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1796965200&period2=1797051600&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usMU"
       ],
       "reviewSources": []
@@ -109,8 +109,8 @@
     {
       "id": "microsoft",
       "currency": "USD",
-      "marketAsOf": "2026-12-10",
-      "close": "441.60",
+      "marketAsOf": "2026-12-11",
+      "close": "439.91",
       "planRevision": 1,
       "matches": [
         {
@@ -120,17 +120,16 @@
         }
       ],
       "status": "defer",
-      "note": "441.60美元仍在480美元首档内，435美元第二档未到。欧委会12月8日正式指定Azure为《数字市场法》守门人，给予六个月合规期。新义务涉及客户切换和数据可携带性。最新公司文件尚未量化续约、定价、云毛利及现金回报影响，首笔按原风险规则继续暂缓。12月10日为已公告股息的派付日，11月19日已除息。",
+      "note": "439.91美元满足480美元首档，435美元第二档未到。欧委会12月8日指定Azure为《数字市场法》守门人，给予六个月合规期。公司此前发布的Azure经营指引早于该决定。按原重大监管风险规则暂缓首笔，待复核客户迁移与数据可携带性安排对续约、定价、云毛利和资本开支后现金回报的影响。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1796878800&period2=1796965200&interval=1d&events=div%2Csplits",
+        "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1796965200&period2=1797051600&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usMSFT"
       ],
       "reviewSources": [
         "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
-        "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+        "https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-2704_en.pdf",
         "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
-        "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
-        "https://news.microsoft.com/source/2026/09/15/microsoft-announces-quarterly-dividend-increase-7/"
+        "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1"
       ]
     },
     {
@@ -166,8 +165,8 @@
     {
       "id": "nvidia",
       "currency": "USD",
-      "marketAsOf": "2026-12-10",
-      "close": "125.57",
+      "marketAsOf": "2026-12-11",
+      "close": "127.53",
       "planRevision": 1,
       "matches": [
         {
@@ -202,16 +201,17 @@
         }
       ],
       "status": "defer",
-      "note": "125.57美元跌穿155、145和130美元前三档，115美元第四档未到。12月10日众议院闭门听证的书面陈述提出，对区域云服务商供应整机并保留设备所有权。新模式的合同条款、资本占用与回款影响待核。最新10-Q确认内控重大缺陷，独立调查及整改仍未完成。继续暂缓首笔，待核整改有效性、客户信用、交付与回款。第三笔仍须再有一个季度的经营验证。",
+      "note": "127.53美元低于155、145和130美元前三档，115美元第四档未到。最新10-Q确认财务报告内控存在重大缺陷，公司表示已发布报表未因此出现错报，独立调查及整改有效性仍待确认。按原计划暂缓首笔，复核出口合规、管理层监督、客户信用、交付与回款。第三笔仍须再有一个季度的经营验证。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1796878800&period2=1796965200&interval=1d&events=div%2Csplits",
+        "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1796965200&period2=1797051600&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usNVDA"
       ],
       "reviewSources": [
         "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
         "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/",
-        "https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf",
-        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+        "https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf"
       ]
     },
     {
