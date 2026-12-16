@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T08:51:07+00:00",
+  "updatedAt": "2026-12-16T21:45:19+00:00",
   "checks": [
     {
       "id": "apple",
       "currency": "USD",
-      "marketAsOf": "2026-12-15",
-      "close": "327.68",
+      "marketAsOf": "2026-12-16",
+      "close": "326.57",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1797310800&period2=1797397200&interval=1d&events=div%2Csplits",
+        "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1797397200&period2=1797483600&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usAAPL"
       ],
       "reviewSources": []
@@ -86,14 +86,14 @@
     {
       "id": "micron",
       "currency": "USD",
-      "marketAsOf": "2026-12-15",
-      "close": "743.26",
+      "marketAsOf": "2026-12-16",
+      "close": "801.79",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1797310800&period2=1797397200&interval=1d&events=div%2Csplits",
+        "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1797397200&period2=1797483600&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usMU"
       ],
       "reviewSources": []
@@ -101,8 +101,8 @@
     {
       "id": "microsoft",
       "currency": "USD",
-      "marketAsOf": "2026-12-15",
-      "close": "422.28",
+      "marketAsOf": "2026-12-16",
+      "close": "422.29",
       "planRevision": 1,
       "matches": [
         {
@@ -117,9 +117,9 @@
         }
       ],
       "status": "defer",
-      "note": "422.28美元达到480和435美元前两档，390美元第三档未到。欧委会已将Azure指定为《数字市场法》守门人，微软通报近期存储与DNS故障已缓解。首笔按原监管风险规则继续暂缓，待复核合规安排与服务质量对续约、定价、云毛利及资本开支后现金回报的影响。后续按原分批次序执行。",
+      "note": "422.29美元达到480和435美元前两档，390美元第三档未到。Azure被欧委会指定为《数字市场法》守门人，近期存储与DNS故障已缓解。首笔按原重大监管风险规则暂缓，待核合规安排与故障后续对客户续约、定价、云毛利和资本开支后现金回报的影响。第二档按原分批次序处理。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1797310800&period2=1797397200&interval=1d&events=div%2Csplits",
+        "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1797397200&period2=1797483600&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usMSFT"
       ],
       "reviewSources": [
@@ -165,8 +165,8 @@
     {
       "id": "nvidia",
       "currency": "USD",
-      "marketAsOf": "2026-12-15",
-      "close": "119.22",
+      "marketAsOf": "2026-12-16",
+      "close": "123.28",
       "planRevision": 1,
       "matches": [
         {
@@ -201,14 +201,15 @@
         }
       ],
       "status": "defer",
-      "note": "119.22美元达到155、145和130美元前三档，115美元第四档未到。10-Q披露的财务报告内控重大缺陷仍待验证整改成效。路透援引知情人士称部分面向中国客户的AI芯片暂停出货，范围和持续时间待公司确认。公司第四财季指引已按中国数据中心计算业务收入为零编制。按原计划暂缓首笔，待复核管理监督、出口合规、交付与回款。",
+      "note": "123.28美元达到155、145和130美元前三档，115美元第四档未到。10-Q披露的财务报告内控重大缺陷仍待核验整改成效。参议院银行委员会安排12月17日举行出口管制监督听证。部分对华出货暂停的范围和期限待公司确认。按原计划暂缓首笔，继续核查管理监督、出口合规、客户信用和交付回款。第三笔仍需额外一季经营验证。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1797310800&period2=1797397200&interval=1d&events=div%2Csplits",
+        "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1797397200&period2=1797483600&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usNVDA"
       ],
       "reviewSources": [
         "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
         "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+        "https://www.banking.senate.gov/newsroom/minority/ahead-of-lutnick-testimony-warren-seeks-complete-information-from-commerce-about-licenses-authorizing-the-export-of-advanced-ai-chips-to-china/",
         "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400"
       ]
     },
