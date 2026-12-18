@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T21:45:19+00:00",
+  "updatedAt": "2026-12-18T04:34:54+00:00",
   "checks": [
     {
       "id": "apple",
@@ -20,64 +20,60 @@
     {
       "id": "byd",
       "currency": "CNY",
-      "marketAsOf": "2026-12-16",
-      "close": "74.91",
+      "marketAsOf": "2026-12-17",
+      "close": "74.59",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://qt.gtimg.cn/q=sz002594",
-        "https://hq.sinajs.cn/list=sz002594",
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.002594&klt=101&fqt=0&beg=20261216&end=20261216&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57"
+        "https://query1.finance.yahoo.com/v8/finance/chart/002594.SZ?period1=1797436800&period2=1797523200&interval=1d&events=div%2Csplits",
+        "https://www.zhunshangshi.com/stock/002594/"
       ],
       "reviewSources": []
     },
     {
       "id": "cmb",
       "currency": "CNY",
-      "marketAsOf": "2026-12-16",
-      "close": "42.11",
+      "marketAsOf": "2026-12-17",
+      "close": "42.24",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://qt.gtimg.cn/q=sh600036",
-        "https://hq.sinajs.cn/list=sh600036",
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600036&klt=101&fqt=0&beg=20261216&end=20261216&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57"
+        "https://query1.finance.yahoo.com/v8/finance/chart/600036.SS?period1=1797436800&period2=1797523200&interval=1d&events=div%2Csplits",
+        "https://cn.investing.com/equities/merchants-bank-historical-data"
       ],
       "reviewSources": []
     },
     {
       "id": "cypc",
       "currency": "CNY",
-      "marketAsOf": "2026-12-16",
-      "close": "30.67",
+      "marketAsOf": "2026-12-17",
+      "close": "30.37",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://qt.gtimg.cn/q=sh600900",
-        "https://hq.sinajs.cn/list=sh600900",
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600900&klt=101&fqt=0&beg=20261216&end=20261216&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57"
+        "https://query1.finance.yahoo.com/v8/finance/chart/600900.SS?period1=1797436800&period2=1797523200&interval=1d&events=div%2Csplits",
+        "https://summary.jrj.com.cn/stock/sh/600900"
       ],
       "reviewSources": []
     },
     {
       "id": "laopu",
       "currency": "HKD",
-      "marketAsOf": "2026-12-16",
-      "close": "263.40",
+      "marketAsOf": "2026-12-17",
+      "close": "263.20",
       "planRevision": 3,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://qt.gtimg.cn/q=hk06181",
-        "https://hq.sinajs.cn/list=rt_hk06181",
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=116.06181&klt=101&fqt=0&beg=20261216&end=20261216&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57"
+        "https://query1.finance.yahoo.com/v8/finance/chart/6181.HK?period1=1797436800&period2=1797523200&interval=1d&events=div%2Csplits",
+        "https://longbridge.com/zh-CN/quote/06181.HK"
       ],
       "reviewSources": [
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112500533_c.pdf"
@@ -133,34 +129,34 @@
     {
       "id": "midea",
       "currency": "CNY",
-      "marketAsOf": "2026-12-16",
-      "close": "92.62",
+      "marketAsOf": "2026-12-17",
+      "close": "92.53",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://qt.gtimg.cn/q=sz000333",
-        "https://hq.sinajs.cn/list=sz000333",
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.000333&klt=101&fqt=0&beg=20261216&end=20261216&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57"
+        "https://query1.finance.yahoo.com/v8/finance/chart/000333.SZ?period1=1797436800&period2=1797523200&interval=1d&events=div%2Csplits",
+        "https://summary.jrj.com.cn/stock/sz/000333"
       ],
       "reviewSources": []
     },
     {
       "id": "moutai",
       "currency": "CNY",
-      "marketAsOf": "2026-12-16",
-      "close": "1514.02",
+      "marketAsOf": "2026-12-17",
+      "close": "1512.00",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://qt.gtimg.cn/q=sh600519",
-        "https://hq.sinajs.cn/list=sh600519",
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600519&klt=101&fqt=0&beg=20261216&end=20261216&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57"
+        "https://query1.finance.yahoo.com/v8/finance/chart/600519.SS?period1=1797436800&period2=1797523200&interval=1d&events=div%2Csplits",
+        "https://cn.investing.com/equities/moutai-historical-data"
       ],
-      "reviewSources": []
+      "reviewSources": [
+        "https://static.cninfo.com.cn/finalpage/2026-12-12/1225720858.PDF"
+      ]
     },
     {
       "id": "nvidia",
@@ -216,55 +212,48 @@
     {
       "id": "popmart",
       "currency": "HKD",
-      "marketAsOf": "2026-12-16",
-      "close": "135.00",
+      "marketAsOf": "2026-12-17",
+      "close": "133.80",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://qt.gtimg.cn/q=hk09992",
-        "https://hq.sinajs.cn/list=rt_hk09992",
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=116.09992&klt=101&fqt=0&beg=20261216&end=20261216&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57"
+        "https://query1.finance.yahoo.com/v8/finance/chart/9992.HK?period1=1797436800&period2=1797523200&interval=1d&events=div%2Csplits",
+        "https://content.etnet.com.hk/content/cpyrevamp/sc/stock_quote.php?code=09992"
       ],
       "reviewSources": []
     },
     {
       "id": "zijin",
       "currency": "CNY",
-      "marketAsOf": "2026-12-16",
-      "close": "24.65",
+      "marketAsOf": "2026-12-17",
+      "close": "25.25",
       "planRevision": 5,
       "matches": [
         {
           "variant": 0,
           "order": 0,
           "position": "within"
-        },
-        {
-          "variant": 0,
-          "order": 1,
-          "position": "within"
         }
       ],
       "status": "defer",
-      "note": "24.65元达到27元和25元前两档，23元第三档未到。原研究有效期于12月8日收盘届满，未执行批次暂缓。结合12月30日股东会的注册资本议案，重启前按原计划复核股本、巨龙与卡莫阿产量和成本、金铜实际售价及下行情景现金流。",
+      "note": "25.25元达到27元首档，高于25元第二档。原研究有效期于12月8日收盘届满，未执行批次暂缓。12月17日披露确认12月16日回购100万股A股作库存股，另有董事行权发行30万股。重启前复核最新股本、巨龙二期与卡莫阿产量和成本、金铜实际售价及下行情景现金流。",
       "quoteSources": [
-        "https://qt.gtimg.cn/q=sh601899",
-        "https://hq.sinajs.cn/list=sh601899",
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.601899&klt=101&fqt=0&beg=20261216&end=20261216&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57"
+        "https://query1.finance.yahoo.com/v8/finance/chart/601899.SS?period1=1797436800&period2=1797523200&interval=1d&events=div%2Csplits",
+        "https://hk.investing.com/equities/zijin-mining-historical-data"
       ],
       "reviewSources": [
         "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620996.PDF",
         "https://www.ivanhoemines.com/wp-content/uploads/20261103-IVN_release_translation_VF.pdf",
-        "https://www.zjky.cn/upload/file/2026/12/14/4683e307658343a7a57ced5e9714041e.pdf"
+        "https://www.zjky.cn/upload/file/2026/12/17/c863978531de44ee831d1bda5c114eb0.pdf"
       ]
     },
     {
       "id": "zijin",
       "currency": "HKD",
-      "marketAsOf": "2026-12-16",
-      "close": "24.48",
+      "marketAsOf": "2026-12-17",
+      "close": "24.84",
       "planRevision": 5,
       "matches": [
         {
@@ -276,25 +265,19 @@
           "variant": 1,
           "order": 1,
           "position": "within"
-        },
-        {
-          "variant": 1,
-          "order": 2,
-          "position": "within"
         }
       ],
       "status": "defer",
-      "note": "24.48港元达到28.80、27和24.50港元三档，本次新到第三档。按每港元兑0.85603元人民币中间价折算，较A股低约15.0%。研究有效期于12月8日收盘届满，未执行批次暂缓。重启前复核矿山产量与成本、下行情景现金流、换汇和税费。分批轮次按已确认的真实成交判断。",
+      "note": "24.84港元达到28.80和27港元前两档，较24.50港元第三档高0.34港元。按当日中间价折算，较A股低约15.8%。原研究有效期于12月8日收盘届满，未执行批次暂缓。重启前复核主要矿山、金铜实际售价与成本、下行情景现金流，并核对换汇和税费。",
       "quoteSources": [
-        "https://qt.gtimg.cn/q=hk02899",
-        "https://hq.sinajs.cn/list=rt_hk02899",
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=116.02899&klt=101&fqt=0&beg=20261216&end=20261216&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57"
+        "https://query1.finance.yahoo.com/v8/finance/chart/2899.HK?period1=1797436800&period2=1797523200&interval=1d&events=div%2Csplits",
+        "https://stock.stockstar.com/RB2026121700028829.shtml"
       ],
       "reviewSources": [
         "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620996.PDF",
         "https://www.ivanhoemines.com/wp-content/uploads/20261103-IVN_release_translation_VF.pdf",
-        "https://www.zjky.cn/upload/file/2026/12/14/4683e307658343a7a57ced5e9714041e.pdf",
-        "https://www2.xinhuanet.com/20261216/7919f65ebb1346848142d05abcb44e78/c.html"
+        "https://www.zjky.cn/upload/file/2026/12/17/c863978531de44ee831d1bda5c114eb0.pdf",
+        "https://www.xinhuanet.com/20261217/ca33c9a47833499bb5dfbd29287a0f2e/c.html"
       ]
     }
   ]
