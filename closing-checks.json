@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T04:34:54+00:00",
+  "updatedAt": "2026-12-18T04:38:13+00:00",
   "checks": [
     {
       "id": "apple",
       "currency": "USD",
-      "marketAsOf": "2026-12-16",
-      "close": "326.57",
+      "marketAsOf": "2026-12-17",
+      "close": "328.73",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1797397200&period2=1797483600&interval=1d&events=div%2Csplits",
+        "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1797483600&period2=1797570000&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usAAPL"
       ],
       "reviewSources": []
@@ -82,14 +82,14 @@
     {
       "id": "micron",
       "currency": "USD",
-      "marketAsOf": "2026-12-16",
-      "close": "801.79",
+      "marketAsOf": "2026-12-17",
+      "close": "859.81",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1797397200&period2=1797483600&interval=1d&events=div%2Csplits",
+        "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1797483600&period2=1797570000&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usMU"
       ],
       "reviewSources": []
@@ -97,31 +97,25 @@
     {
       "id": "microsoft",
       "currency": "USD",
-      "marketAsOf": "2026-12-16",
-      "close": "422.29",
+      "marketAsOf": "2026-12-17",
+      "close": "439.20",
       "planRevision": 1,
       "matches": [
         {
           "variant": 0,
           "order": 0,
           "position": "within"
-        },
-        {
-          "variant": 0,
-          "order": 1,
-          "position": "within"
         }
       ],
       "status": "defer",
-      "note": "422.29美元达到480和435美元前两档，390美元第三档未到。Azure被欧委会指定为《数字市场法》守门人，近期存储与DNS故障已缓解。首笔按原重大监管风险规则暂缓，待核合规安排与故障后续对客户续约、定价、云毛利和资本开支后现金回报的影响。第二档按原分批次序处理。",
+      "note": "439.20美元仅达到480美元首档，已回到435美元第二档上方。微软的初步复盘确认Azure存储故障已恢复，最终复盘待发布。欧委会将Azure指定为《数字市场法》守门人，首笔按原重大监管风险规则暂缓，待复核合规安排和服务质量对续约、云毛利及资本开支后现金回报的影响。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1797397200&period2=1797483600&interval=1d&events=div%2Csplits",
+        "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1797483600&period2=1797570000&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usMSFT"
       ],
       "reviewSources": [
         "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
         "https://azure.status.microsoft/en-gb/status/history/",
-        "https://news.microsoft.com/events/microsoft-responds/2026/live-news/",
         "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
         "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1"
       ]
@@ -161,8 +155,8 @@
     {
       "id": "nvidia",
       "currency": "USD",
-      "marketAsOf": "2026-12-16",
-      "close": "123.28",
+      "marketAsOf": "2026-12-17",
+      "close": "137.77",
       "planRevision": 1,
       "matches": [
         {
@@ -176,11 +170,6 @@
           "position": "within"
         },
         {
-          "variant": 0,
-          "order": 2,
-          "position": "within"
-        },
-        {
           "variant": 1,
           "order": 0,
           "position": "within"
@@ -189,23 +178,18 @@
           "variant": 1,
           "order": 1,
           "position": "within"
-        },
-        {
-          "variant": 1,
-          "order": 2,
-          "position": "within"
         }
       ],
       "status": "defer",
-      "note": "123.28美元达到155、145和130美元前三档，115美元第四档未到。10-Q披露的财务报告内控重大缺陷仍待核验整改成效。参议院银行委员会安排12月17日举行出口管制监督听证。部分对华出货暂停的范围和期限待公司确认。按原计划暂缓首笔，继续核查管理监督、出口合规、客户信用和交付回款。第三笔仍需额外一季经营验证。",
+      "note": "137.77美元达到155和145美元前两档，已回到130美元第三档上方。12月17日参议院听证继续审查先进芯片出口许可与执行，仍需核实对实际交付与回款的影响。公司10-Q披露的财务报告内控重大缺陷尚待验证整改成效。按原计划暂缓首笔，待核管理监督、出口合规、客户信用与回款。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1797397200&period2=1797483600&interval=1d&events=div%2Csplits",
+        "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1797483600&period2=1797570000&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usNVDA"
       ],
       "reviewSources": [
         "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+        "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
         "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
-        "https://www.banking.senate.gov/newsroom/minority/ahead-of-lutnick-testimony-warren-seeks-complete-information-from-commerce-about-licenses-authorizing-the-export-of-advanced-ai-chips-to-china/",
         "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400"
       ]
     },
