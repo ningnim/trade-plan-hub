@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T08:50:06+00:00",
+  "updatedAt": "2026-12-21T23:30:15+00:00",
   "checks": [
     {
       "id": "apple",
       "currency": "USD",
-      "marketAsOf": "2026-12-18",
-      "close": "337.76",
+      "marketAsOf": "2026-12-21",
+      "close": "342.01",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1797570000&period2=1797656400&interval=1d&events=div%2Csplits",
+        "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1797829200&period2=1797915600&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usAAPL"
       ],
       "reviewSources": []
@@ -82,14 +82,14 @@
     {
       "id": "micron",
       "currency": "USD",
-      "marketAsOf": "2026-12-18",
-      "close": "806.37",
+      "marketAsOf": "2026-12-21",
+      "close": "800.00",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1797570000&period2=1797656400&interval=1d&events=div%2Csplits",
+        "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1797829200&period2=1797915600&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usMU"
       ],
       "reviewSources": []
@@ -97,8 +97,8 @@
     {
       "id": "microsoft",
       "currency": "USD",
-      "marketAsOf": "2026-12-18",
-      "close": "452.15",
+      "marketAsOf": "2026-12-21",
+      "close": "458.76",
       "planRevision": 1,
       "matches": [
         {
@@ -108,9 +108,9 @@
         }
       ],
       "status": "defer",
-      "note": "452.15美元达到480美元首档，高于435美元第二档。欧委会已将Azure指定为《数字市场法》守门人。微软最新公开季度指引早于该决定，Azure存储中断已恢复并发布初步复盘。首笔按原重大监管风险规则暂缓，待复核欧盟合规安排和故障后续对客户续约、云毛利及资本开支后现金回报的影响。",
+      "note": "458.76美元达到480美元首档，高于435美元第二档。欧委会已将Azure指定为《数字市场法》守门人，微软的公开季度指引早于该决定。按原重大监管风险规则暂缓首笔，待复核合规安排对客户迁移、续约、云毛利与资本开支后现金回报的影响，并查看近期存储故障后续。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1797570000&period2=1797656400&interval=1d&events=div%2Csplits",
+        "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1797829200&period2=1797915600&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usMSFT"
       ],
       "reviewSources": [
@@ -156,8 +156,8 @@
     {
       "id": "nvidia",
       "currency": "USD",
-      "marketAsOf": "2026-12-18",
-      "close": "141.22",
+      "marketAsOf": "2026-12-21",
+      "close": "141.44",
       "planRevision": 1,
       "matches": [
         {
@@ -182,15 +182,16 @@
         }
       ],
       "status": "defer",
-      "note": "141.22美元达到155和145美元前两档，高于130美元第三档。美国商务部工业与安全局12月18日生效的新规将47个实体纳入实体清单。参议员布克继续追问董事会对首席执行官复任的决策。最新10-Q披露的财务报告内控重大缺陷仍待整改验证。首笔按原计划暂缓，待核新规对客户、交付与回款的影响，以及治理和内控整改成效。",
+      "note": "141.44美元达到155和145美元前两档，高于130美元第三档。美国众议院12月21日通过先进芯片出口管制法案S.6088，两院已通过，待总统签署。公司10-Q披露的财务报告内控重大缺陷仍待整改验证。按原计划暂缓首笔，待核法案后续及出口合规变化对客户交付和回款的影响，并验证内控整改成效。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1797570000&period2=1797656400&interval=1d&events=div%2Csplits",
+        "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1797829200&period2=1797915600&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usNVDA"
       ],
       "reviewSources": [
+        "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html",
+        "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7",
         "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
         "https://public-inspection.federalregister.gov/2026-26009.pdf",
-        "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation",
         "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
       ]
     },
