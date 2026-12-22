@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T08:42:30+00:00",
+  "updatedAt": "2026-12-22T22:15:38+00:00",
   "checks": [
     {
       "id": "apple",
       "currency": "USD",
-      "marketAsOf": "2026-12-21",
-      "close": "342.01",
+      "marketAsOf": "2026-12-22",
+      "close": "341.54",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1797829200&period2=1797915600&interval=1d&events=div%2Csplits",
+        "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1797915600&period2=1798002000&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usAAPL"
       ],
       "reviewSources": []
@@ -84,23 +84,24 @@
     {
       "id": "micron",
       "currency": "USD",
-      "marketAsOf": "2026-12-21",
-      "close": "800.00",
+      "marketAsOf": "2026-12-22",
+      "close": "773.915",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1797829200&period2=1797915600&interval=1d&events=div%2Csplits",
-        "https://qt.gtimg.cn/q=usMU"
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=105.MU&klt=101&fqt=0&beg=20261222&end=20261222&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57",
+        "https://hq.sinajs.cn/list=gb_mu",
+        "https://stockanalysis.com/stocks/mu/history/?p=custom&start=2026-12-22&end=2026-12-22"
       ],
       "reviewSources": []
     },
     {
       "id": "microsoft",
       "currency": "USD",
-      "marketAsOf": "2026-12-21",
-      "close": "458.76",
+      "marketAsOf": "2026-12-22",
+      "close": "458.91",
       "planRevision": 1,
       "matches": [
         {
@@ -110,9 +111,9 @@
         }
       ],
       "status": "defer",
-      "note": "458.76美元达到480美元首档，高于435美元第二档。欧委会已将Azure指定为《数字市场法》守门人，微软的公开季度指引早于该决定。按原重大监管风险规则暂缓首笔，待复核合规安排对客户迁移、续约、云毛利与资本开支后现金回报的影响，并查看近期存储故障后续。",
+      "note": "微软收458.91美元，达到480美元首档，高于435美元第二档。欧委会已将Azure指定为《数字市场法》守门人，现有季度指引早于该决定。Azure披露12月13日存储故障的客户影响已于14日消除。按原重大监管风险规则暂缓首笔，待微软披露合规安排并复核客户迁移和续约、云毛利及资本开支后的现金回报。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1797829200&period2=1797915600&interval=1d&events=div%2Csplits",
+        "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1797915600&period2=1798002000&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usMSFT"
       ],
       "reviewSources": [
@@ -157,8 +158,8 @@
     {
       "id": "nvidia",
       "currency": "USD",
-      "marketAsOf": "2026-12-21",
-      "close": "141.44",
+      "marketAsOf": "2026-12-22",
+      "close": "134.93",
       "planRevision": 1,
       "matches": [
         {
@@ -183,16 +184,16 @@
         }
       ],
       "status": "defer",
-      "note": "141.44美元达到155和145美元前两档，高于130美元第三档。美国众议院12月21日通过先进芯片出口管制法案S.6088，两院已通过，待总统签署。公司10-Q披露的财务报告内控重大缺陷仍待整改验证。按原计划暂缓首笔，待核法案后续及出口合规变化对客户交付和回款的影响，并验证内控整改成效。",
+      "note": "英伟达收134.93美元，达到155和145美元前两档，高于130美元第三档。美国国会通过先进芯片出口管制法案S.6088，12月22日已公布最终文本，仍待总统处置。标普同日因治理风险将长期发行人评级从AA降至AA-，展望负面。原计划要求复核管理交接、交付和回款，未执行批次暂缓。恢复前核验监管进展对交付和回款的影响、内控整改成效，并按原顺序复核第一笔尚未成交的批次。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1797829200&period2=1797915600&interval=1d&events=div%2Csplits",
+        "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1797915600&period2=1798002000&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usNVDA"
       ],
       "reviewSources": [
-        "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html",
-        "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7",
+        "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+        "https://clerk.house.gov/Votes/2026382",
+        "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945",
         "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
-        "https://public-inspection.federalregister.gov/2026-26009.pdf",
         "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
       ]
     },
