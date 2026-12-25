@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T21:46:58+00:00",
+  "updatedAt": "2026-12-25T08:47:16+00:00",
   "checks": [
     {
       "id": "apple",
@@ -21,14 +21,14 @@
     {
       "id": "byd",
       "currency": "CNY",
-      "marketAsOf": "2026-12-24",
-      "close": "74.24",
+      "marketAsOf": "2026-12-25",
+      "close": "74.70",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.002594&klt=101&fqt=0&beg=20261224&end=20261224&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.002594&klt=101&fqt=0&beg=20261225&end=20261225&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57",
         "https://hq.sinajs.cn/list=sz002594",
         "https://qt.gtimg.cn/q=sz002594"
       ],
@@ -37,14 +37,14 @@
     {
       "id": "cmb",
       "currency": "CNY",
-      "marketAsOf": "2026-12-24",
-      "close": "43.80",
+      "marketAsOf": "2026-12-25",
+      "close": "44.09",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600036&klt=101&fqt=0&beg=20261224&end=20261224&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600036&klt=101&fqt=0&beg=20261225&end=20261225&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57",
         "https://hq.sinajs.cn/list=sh600036",
         "https://qt.gtimg.cn/q=sh600036"
       ],
@@ -53,14 +53,14 @@
     {
       "id": "cypc",
       "currency": "CNY",
-      "marketAsOf": "2026-12-24",
-      "close": "30.92",
+      "marketAsOf": "2026-12-25",
+      "close": "30.91",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600900&klt=101&fqt=0&beg=20261224&end=20261224&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600900&klt=101&fqt=0&beg=20261225&end=20261225&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57",
         "https://hq.sinajs.cn/list=sh600900",
         "https://qt.gtimg.cn/q=sh600900"
       ],
@@ -126,14 +126,14 @@
     {
       "id": "midea",
       "currency": "CNY",
-      "marketAsOf": "2026-12-24",
-      "close": "94.32",
+      "marketAsOf": "2026-12-25",
+      "close": "95.70",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.000333&klt=101&fqt=0&beg=20261224&end=20261224&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.000333&klt=101&fqt=0&beg=20261225&end=20261225&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57",
         "https://hq.sinajs.cn/list=sz000333",
         "https://qt.gtimg.cn/q=sz000333"
       ],
@@ -142,14 +142,14 @@
     {
       "id": "moutai",
       "currency": "CNY",
-      "marketAsOf": "2026-12-24",
-      "close": "1526.75",
+      "marketAsOf": "2026-12-25",
+      "close": "1531.49",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600519&klt=101&fqt=0&beg=20261224&end=20261224&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600519&klt=101&fqt=0&beg=20261225&end=20261225&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57",
         "https://hq.sinajs.cn/list=sh600519",
         "https://qt.gtimg.cn/q=sh600519"
       ],
@@ -216,20 +216,25 @@
     {
       "id": "zijin",
       "currency": "CNY",
-      "marketAsOf": "2026-12-24",
-      "close": "25.06",
+      "marketAsOf": "2026-12-25",
+      "close": "24.86",
       "planRevision": 5,
       "matches": [
         {
           "variant": 0,
           "order": 0,
           "position": "within"
+        },
+        {
+          "variant": 0,
+          "order": 1,
+          "position": "within"
         }
       ],
       "status": "defer",
-      "note": "A股收25.06元，达到27元首档，25元及23元两档收盘未到。原研究有效期于12月8日收盘届满，暂缓未执行批次。公司公告巨龙较上次新增备案铜金属储量548.62万吨，其中深部矿业权证仍在办理。恢复前须把许可、巨龙二期实际产量与成本、朱诺进度、卡莫阿最新指引及金铜实现价纳入下行情景现金流复核。",
+      "note": "A股收24.86元，达到27元和25元前两档，高于23元第三档。原研究有效期于12月8日收盘届满，暂缓未执行批次。巨龙新增备案铜金属储量548.62万吨，深部矿业权证仍在办理。恢复前按原计划复核巨龙二期实际产量与成本、朱诺进度、卡莫阿指引、金铜实际售价和下行情景现金流。待复核通过再按原顺序考虑下一笔，只有确认成交才推进轮次。",
       "quoteSources": [
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.601899&klt=101&fqt=0&beg=20261224&end=20261224&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.601899&klt=101&fqt=0&beg=20261225&end=20261225&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57",
         "https://hq.sinajs.cn/list=sh601899",
         "https://qt.gtimg.cn/q=sh601899"
       ],
