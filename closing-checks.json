@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T08:43:15+00:00",
+  "updatedAt": "2026-12-30T21:51:35+00:00",
   "checks": [
     {
       "id": "apple",
       "currency": "USD",
-      "marketAsOf": "2026-12-29",
-      "close": "343.40",
+      "marketAsOf": "2026-12-30",
+      "close": "339.98",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1798520400&period2=1798606800&interval=1d&events=div%2Csplits",
+        "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1798606800&period2=1798693200&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usAAPL",
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=105.AAPL&klt=101&fqt=0&beg=20261229&end=20261229&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57"
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=105.AAPL&klt=101&fqt=0&beg=20261230&end=20261230&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57"
       ],
       "reviewSources": []
     },
@@ -100,24 +100,24 @@
     {
       "id": "micron",
       "currency": "USD",
-      "marketAsOf": "2026-12-29",
-      "close": "712.35",
+      "marketAsOf": "2026-12-30",
+      "close": "698.22",
       "planRevision": 1,
       "matches": [],
       "status": "not_reached",
       "note": "收盘价尚未进入计划参考区间。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1798520400&period2=1798606800&interval=1d&events=div%2Csplits",
+        "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1798606800&period2=1798693200&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usMU",
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=105.MU&klt=101&fqt=0&beg=20261229&end=20261229&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57"
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=105.MU&klt=101&fqt=0&beg=20261230&end=20261230&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57"
       ],
       "reviewSources": []
     },
     {
       "id": "microsoft",
       "currency": "USD",
-      "marketAsOf": "2026-12-29",
-      "close": "461.84",
+      "marketAsOf": "2026-12-30",
+      "close": "462.17",
       "planRevision": 1,
       "matches": [
         {
@@ -127,14 +127,14 @@
         }
       ],
       "status": "defer",
-      "note": "微软收461.84美元，达到480美元首档，高于435美元第二档。欧委会已将Azure指定为《数字市场法》守门人，要求六个月内合规。公司现有季度指引早于该决定，尚缺可量化经营影响的披露。按原重大监管风险规则暂缓首笔，待核实合规安排以及客户迁移、续约、云毛利和资本开支后的现金回报。",
+      "note": "微软收462.17美元，达到480美元首档，高于435美元第二档。欧委会已将Azure指定为《数字市场法》守门人，要求六个月内合规。现有季度指引早于该决定，尚缺可量化经营影响的公司披露。按原重大监管风险规则暂缓首笔，待核实合规安排对客户迁移、续约、云毛利和资本开支后现金回报的影响。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1798520400&period2=1798606800&interval=1d&events=div%2Csplits",
+        "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1798606800&period2=1798693200&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usMSFT",
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=105.MSFT&klt=101&fqt=0&beg=20261229&end=20261229&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57"
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=105.MSFT&klt=101&fqt=0&beg=20261230&end=20261230&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57"
       ],
       "reviewSources": [
-        "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2704",
+        "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
         "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
         "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
       ]
@@ -174,8 +174,8 @@
     {
       "id": "nvidia",
       "currency": "USD",
-      "marketAsOf": "2026-12-29",
-      "close": "140.11",
+      "marketAsOf": "2026-12-30",
+      "close": "136.67",
       "planRevision": 1,
       "matches": [
         {
@@ -200,16 +200,15 @@
         }
       ],
       "status": "defer",
-      "note": "英伟达收140.11美元，达到155和145美元前两档，高于130美元第三档。众议院记录显示，芯片出口管制法案S.6088于12月21日送交总统。总统表示将让法案在无签署的情况下推进，目前仍待正式成法与实施安排。公司10-Q披露的财务报告内控重大缺陷仍待验证整改。按原计划暂缓未执行批次，待复核管理交接、出口合规对客户交付与回款的影响，再按原顺序考虑下一笔。",
+      "note": "英伟达收136.67美元，达到155和145美元前两档，高于130美元第三档。S.6088已获国会通过并送交总统，当前仍待正式成法及实施安排。公司季度指引未计入来自中国的数据中心计算收入，10-Q披露的财务报告内控重大缺陷仍待验证整改。按原监管和治理风险要求暂缓未执行批次，恢复前复核管理交接、出口合规对交付与回款的影响，再按原顺序考虑下一笔。",
       "quoteSources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1798520400&period2=1798606800&interval=1d&events=div%2Csplits",
+        "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1798606800&period2=1798693200&interval=1d&events=div%2Csplits",
         "https://qt.gtimg.cn/q=usNVDA",
-        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=105.NVDA&klt=101&fqt=0&beg=20261229&end=20261229&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57"
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=105.NVDA&klt=101&fqt=0&beg=20261230&end=20261230&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57"
       ],
       "reviewSources": [
-        "https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-28/html/CCAL-119hcal-2026-12-28-pt13.htm",
         "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
-        "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d",
+        "https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-28/html/CCAL-119hcal-2026-12-28-pt13.htm",
         "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
         "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
       ]
